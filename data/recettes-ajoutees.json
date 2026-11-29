@@ -679,5 +679,95 @@
         "Égouttez la tête de veau, découpez-la en tranches épaisses et servez-la bien chaude (ou tiède) nappée de sauce gribiche. Accompagnez traditionnellement de pommes de terre vapeur (ou à l’anglaise) et éventuellement de légumes."
       ]
     ]
+  },
+  {
+    "id": "tartiflette-traditionnelle",
+    "titre": "Tartiflette traditionnelle",
+    "sousTitre": "Pommes de terre, lardons et reblochon",
+    "categorie": "Plats",
+    "image": "img/ajout-tartiflette-traditionnelle.jpg",
+    "infos": {
+      "parts": "4 personnes",
+      "preparation": "Non précisé",
+      "cuisson": "20 à 25 min",
+      "temperature": "200 °C"
+    },
+    "rendement": {
+      "valeur": 4,
+      "unite": "personnes",
+      "uniteSing": "personne",
+      "pas": 1,
+      "min": 1
+    },
+    "ingredients": [
+      {
+        "t": "1 kg de pommes de terre",
+        "q": 1,
+        "u": "kg",
+        "l": "de pommes de terre"
+      },
+      {
+        "t": "1 de reblochon (environ 450 g)",
+        "q": 1,
+        "l": "de reblochon (environ 450 g)"
+      },
+      {
+        "t": "200 g de lardons fumés",
+        "q": 200,
+        "u": "g",
+        "l": "de lardons fumés"
+      },
+      {
+        "t": "2 oignons",
+        "q": 2,
+        "l": "oignons"
+      },
+      {
+        "t": "20 cl de crème fraîche",
+        "q": 20,
+        "u": "cl",
+        "l": "de crème fraîche"
+      },
+      {
+        "t": "10 cl de vin blanc sec",
+        "q": 10,
+        "u": "cl",
+        "l": "de vin blanc sec"
+      },
+      {
+        "t": "1 gousse d'ail",
+        "q": 1,
+        "u": "gousse",
+        "l": "d'ail"
+      },
+      {
+        "t": "Sel, poivre"
+      },
+      {
+        "t": "Un peu de beurre"
+      }
+    ],
+    "etapes": [
+      [
+        "Cuire les pommes de terre",
+        "Épluche les pommes de terre et fais-les cuire 20 à 25 minutes dans l'eau salée. Elles doivent rester fermes. Égoutte-les puis coupe-les en rondelles."
+      ],
+      [
+        "Faire revenir les oignons et lardons",
+        "Fais revenir les oignons émincés avec les lardons dans une poêle. Ajoute le vin blanc et laisse réduire quelques minutes."
+      ],
+      [
+        "Monter la tartiflette",
+        "Frotte le plat avec la gousse d'ail et beurre-le légèrement. Dispose une couche de pommes de terre, puis le mélange lardons-oignons. Ajoute un peu de crème, poivre, puis recommence."
+      ],
+      [
+        "Ajouter le reblochon",
+        "Coupe le reblochon en deux dans l'épaisseur et pose-le sur le dessus, croûte vers le haut (ou réparti en morceaux sur le plat)."
+      ],
+      [
+        "Enfourner",
+        "Enfourne à 200 °C pendant 20 à 25 minutes, jusqu'à ce que le fromage soit bien fondu et doré."
+      ]
+    ]
   }
 ]
