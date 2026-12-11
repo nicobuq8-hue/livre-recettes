@@ -1,5 +1,5 @@
 /* Service worker — généré par build-sw.py (ne pas modifier à la main) */
-const CACHE = "livre-recettes-80fa0f2922";
+const CACHE = "livre-recettes-a9d3c798ae";
 const ASSETS = [
   "./",
   "index.html",
@@ -15,7 +15,9 @@ const ASSETS = [
   "icons/icon-maskable-512.png",
   "img/ajout-blanquette-de-veau.jpg",
   "img/ajout-navettes.jpg",
+  "img/ajout-pain-epices-lignac.jpg",
   "img/ajout-pate-de-tete-de-porc.jpg",
+  "img/ajout-tartiflette-traditionnelle.jpg",
   "img/ajout-tete-de-veau-sauce-gribiche.jpg",
   "img/boeuf-marrons.jpg",
   "img/boudin-blanc.jpg",

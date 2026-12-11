@@ -769,5 +769,126 @@
         "Enfourne à 200 °C pendant 20 à 25 minutes, jusqu'à ce que le fromage soit bien fondu et doré."
       ]
     ]
+  },
+  {
+    "id": "pain-epices-lignac",
+    "titre": "Pain d’épices de Noël aux zestes d’orange",
+    "sousTitre": "Cyril Lignac",
+    "categorie": "Desserts",
+    "image": "img/ajout-pain-epices-lignac.jpg",
+    "infos": {
+      "parts": "4 personnes",
+      "preparation": "15 min",
+      "cuisson": "45 min",
+      "temperature": "180 °C"
+    },
+    "rendement": {
+      "valeur": 4,
+      "unite": "personnes",
+      "uniteSing": "personne",
+      "pas": 1,
+      "min": 1
+    },
+    "ingredients": [
+      {
+        "g": "Les 3 ingrédients"
+      },
+      {
+        "t": "3 g d’épices à pain d’épices",
+        "q": 3,
+        "u": "g",
+        "l": "d’épices à pain d’épices"
+      },
+      {
+        "t": "1 gousse de vanille",
+        "q": 1,
+        "u": "gousse",
+        "l": "de vanille"
+      },
+      {
+        "t": "1 orange (zestes)",
+        "q": 1,
+        "l": "oranges (zestes)",
+        "sg": "orange (zestes)"
+      },
+      {
+        "g": "Les + du placard"
+      },
+      {
+        "t": "150 g d’eau",
+        "q": 150,
+        "u": "g",
+        "l": "d’eau"
+      },
+      {
+        "t": "25 g de sucre",
+        "q": 25,
+        "u": "g",
+        "l": "de sucre"
+      },
+      {
+        "t": "150 g de miel",
+        "q": 150,
+        "u": "g",
+        "l": "de miel"
+      },
+      {
+        "t": "200 g de farine",
+        "q": 200,
+        "u": "g",
+        "l": "de farine"
+      },
+      {
+        "t": "1 cuil. à café de levure chimique",
+        "q": 1,
+        "u": "cuil. à café",
+        "l": "de levure chimique"
+      },
+      {
+        "t": "10 g de bicarbonate de soude",
+        "q": 10,
+        "u": "g",
+        "l": "de bicarbonate de soude"
+      },
+      {
+        "t": "1 pincée de sel fin"
+      },
+      {
+        "t": "140 g de beurre fondu",
+        "q": 140,
+        "u": "g",
+        "l": "de beurre fondu"
+      },
+      {
+        "t": "Un peu de beurre et de farine pour le moule"
+      },
+      {
+        "g": "Ustensiles"
+      },
+      {
+        "t": "1 casserole moyenne avec couvercle, 1 spatule, 1 couteau d’office, 1 petite planche à découper, 1 Microplane"
+      },
+      {
+        "t": "1 saladier, 1 fouet, 1 moule à cake (18 cm x 8 cm x 6 cm) beurré et fariné"
+      }
+    ],
+    "etapes": [
+      [
+        "Le sirop parfumé aux épices",
+        "Préchauffer le four à 180 °C. Dans une casserole, verser l’eau, le sucre et le miel. Porter le mélange à ébullition. Fendre la gousse de vanille en deux dans la longueur et récupérer les graines. À l’aide d’une Microplane, prélever les zestes d’orange au-dessus de la casserole. Ajouter les graines de vanille et les épices à pain d’épices. Mélanger, couvrir et laisser infuser quelques minutes hors du feu."
+      ],
+      [
+        "L’appareil",
+        "Dans un saladier, verser la farine, la levure, le bicarbonate et le sel fin. Mélanger. Verser progressivement le sirop aux épices sur le mélange de poudres, tout en fouettant pour obtenir une pâte homogène et sans grumeaux. Ajouter le beurre fondu et mélanger à nouveau."
+      ],
+      [
+        "Cuisson du pain d’épices",
+        "Verser l’appareil à pain d’épices dans le moule beurré et fariné. Enfourner 35 minutes à 180 °C."
+      ],
+      [
+        "Dressage",
+        "Au terme de la cuisson, sortir le pain d’épices du four et le laisser tiédir dans son moule. Une fois refroidi, démouler délicatement le pain d’épices. Le déposer sur une planche à découper et couper de belles tranches. Servir."
+      ]
+    ]
   }
 ]
