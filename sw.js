@@ -1,5 +1,5 @@
 /* Service worker — généré par build-sw.py (ne pas modifier à la main) */
-const CACHE = "livre-recettes-43a2e551fa";
+const CACHE = "livre-recettes-dae7de69b6";
 const ASSETS = [
   "./",
   "index.html",
@@ -14,6 +14,7 @@ const ASSETS = [
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",
   "img/ajout-blanquette-de-veau.jpg",
+  "img/ajout-gyozas-poulet.jpg",
   "img/ajout-navettes.jpg",
   "img/ajout-pain-epices-lignac.jpg",
   "img/ajout-pate-de-tete-de-porc.jpg",

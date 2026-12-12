@@ -895,5 +895,184 @@
         "Au terme de la cuisson, sortir le pain d’épices du four et le laisser tiédir dans son moule. Une fois refroidi, démouler délicatement le pain d’épices. Le déposer sur une planche à découper et couper de belles tranches. Servir."
       ]
     ]
+  },
+  {
+    "id": "gyozas-poulet",
+    "titre": "Gyozas au poulet",
+    "sousTitre": "",
+    "categorie": "Entrées",
+    "image": "img/ajout-gyozas-poulet.jpg",
+    "infos": {
+      "parts": "environ 40 gyozas",
+      "preparation": "Environ 1 h 30 (repos de la pâte compris)",
+      "cuisson": "Environ 10 min par poêlée",
+      "temperature": "Poêle"
+    },
+    "rendement": {
+      "valeur": 40,
+      "unite": "gyozas",
+      "uniteSing": "gyoza",
+      "pas": 5,
+      "min": 10
+    },
+    "ingredients": [
+      {
+        "g": "Farce"
+      },
+      {
+        "t": "380 g de poulet haché",
+        "q": 380,
+        "u": "g",
+        "l": "de poulet haché"
+      },
+      {
+        "t": "250 g de chou blanc (partie tendre)",
+        "q": 250,
+        "u": "g",
+        "l": "de chou blanc (partie tendre)"
+      },
+      {
+        "t": "1 carotte moyenne",
+        "q": 1,
+        "l": "carottes moyennes",
+        "sg": "carotte moyenne"
+      },
+      {
+        "t": "4 oignons nouveaux",
+        "q": 4,
+        "l": "oignons nouveaux"
+      },
+      {
+        "t": "2 gousses d’ail",
+        "q": 2,
+        "u": "gousses",
+        "l": "d’ail"
+      },
+      {
+        "t": "25 g de gingembre frais",
+        "q": 25,
+        "u": "g",
+        "l": "de gingembre frais"
+      },
+      {
+        "t": "3 c. à soupe de sauce soja légère",
+        "q": 3,
+        "u": "c. à soupe",
+        "l": "de sauce soja légère"
+      },
+      {
+        "t": "1 c. à soupe + 1 c. à café d’huile de sésame grillée",
+        "q": 4,
+        "u": "c. à café",
+        "l": "d’huile de sésame grillée"
+      },
+      {
+        "t": "1 c. à soupe de saké ou mirin (facultatif)",
+        "q": 1,
+        "u": "c. à soupe",
+        "l": "de saké ou mirin (facultatif)"
+      },
+      {
+        "t": "1 c. à café de sel",
+        "q": 1,
+        "u": "c. à café",
+        "l": "de sel"
+      },
+      {
+        "t": "½ c. à café de poivre blanc",
+        "q": 0.5,
+        "u": "c. à café",
+        "l": "de poivre blanc"
+      },
+      {
+        "t": "2 c. à café de fécule de maïs",
+        "q": 2,
+        "u": "c. à café",
+        "l": "de fécule de maïs"
+      },
+      {
+        "g": "Pâte maison (optionnelle – pour ~40 feuilles)"
+      },
+      {
+        "t": "400 g de farine T45 ou T55",
+        "q": 400,
+        "u": "g",
+        "l": "de farine T45 ou T55"
+      },
+      {
+        "t": "1 c. à café de sel",
+        "q": 1,
+        "u": "c. à café",
+        "l": "de sel"
+      },
+      {
+        "t": "200 ml d’eau bouillante",
+        "q": 200,
+        "u": "ml",
+        "l": "d’eau bouillante"
+      },
+      {
+        "t": "Fécule de maïs pour fariner"
+      },
+      {
+        "g": "Pour la cuisson et la sauce"
+      },
+      {
+        "t": "Huile neutre"
+      },
+      {
+        "t": "150 ml d’eau (pour la slurry)",
+        "q": 150,
+        "u": "ml",
+        "l": "d’eau (pour la slurry)"
+      },
+      {
+        "t": "1,5 c. à café de fécule (pour la slurry)",
+        "q": 1.5,
+        "u": "c. à café",
+        "l": "de fécule (pour la slurry)"
+      },
+      {
+        "t": "4 c. à soupe de sauce soja (pour la sauce)",
+        "q": 4,
+        "u": "c. à soupe",
+        "l": "de sauce soja (pour la sauce)"
+      },
+      {
+        "t": "3 c. à soupe de vinaigre de riz (pour la sauce)",
+        "q": 3,
+        "u": "c. à soupe",
+        "l": "de vinaigre de riz (pour la sauce)"
+      },
+      {
+        "t": "Un peu d’huile pimentée et de sésame (pour la sauce)"
+      }
+    ],
+    "etapes": [
+      [
+        "Chou",
+        "Hachez très finement le chou blanc. Salez-le avec 1 c. à café de sel, laissez dégorger 20 minutes, puis pressez fortement dans un torchon pour enlever un maximum d’eau."
+      ],
+      [
+        "Farce",
+        "Râpez finement la carotte, ciselez les oignons nouveaux, hachez l’ail et râpez le gingembre. Mélangez le tout avec le poulet haché, le chou essoré, la sauce soja, l’huile de sésame, le saké, le sel, le poivre et la fécule. Pétrissez 2–3 minutes à la main jusqu’à obtenir une farce collante. Goûtez et rectifiez l’assaisonnement si besoin."
+      ],
+      [
+        "Pâte (si maison)",
+        "Mélangez farine et sel, incorporez l’eau bouillante, puis pétrissez 8–10 minutes jusqu’à une pâte lisse. Laissez reposer 45–60 minutes. Divisez en 40 boules d’environ 12–13 g, étalez au laminoir à environ 1 mm et découpez des ronds de 9–10 cm. Farinez abondamment avec de la fécule."
+      ],
+      [
+        "Assemblage",
+        "Placez environ 15 g de farce (une bonne cuillère à soupe bombée) au centre de chaque feuille. Humidifiez le bord, pliez et formez 4 à 6 plis sur un côté. Soudez bien."
+      ],
+      [
+        "Cuisson",
+        "Faites chauffer une poêle avec un peu d’huile. Disposez les gyozas et faites dorer le dessous 2–3 minutes. Versez le mélange eau + fécule, couvrez et laissez cuire à la vapeur 5–6 minutes. Découvrez et laissez croustiller 1 minute. Retournez sur une assiette (côté doré vers le haut). Servez bien chaud avec la sauce à tremper."
+      ],
+      [
+        "Astuce",
+        "Si la farce reste un peu trop abondante après essorage du chou, dosez un peu plus généreusement ou congelez le surplus cru."
+      ]
+    ]
   }
 ]
