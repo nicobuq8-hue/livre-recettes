@@ -1,5 +1,5 @@
 /* Service worker — généré par build-sw.py (ne pas modifier à la main) */
-const CACHE = "livre-recettes-6417afb4ca";
+const CACHE = "livre-recettes-43a2e551fa";
 const ASSETS = [
   "./",
   "index.html",
