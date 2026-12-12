@@ -850,10 +850,15 @@
         }
       },
       {
-        "t": "10 g de bicarbonate de soude",
+        "t": "10 g de bicarbonate de soude, ou si pas de bicarbonate : 1 ½ sachet de levure chimique en plus (16,5 g)",
         "q": 10,
         "u": "g",
-        "l": "de bicarbonate de soude"
+        "l": "de bicarbonate de soude",
+        "ou": {
+          "q": 16.5,
+          "u": "g",
+          "l": "de levure chimique en plus si pas de bicarbonate (sachets de 11 g)"
+        }
       },
       {
         "t": "1 pincée de sel fin"
