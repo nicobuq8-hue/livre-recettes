@@ -839,10 +839,15 @@
         "l": "de farine"
       },
       {
-        "t": "1 cuil. à café de levure chimique",
-        "q": 1,
-        "u": "cuil. à café",
-        "l": "de levure chimique"
+        "t": "½ sachet de levure chimique (5,5 g, sachets de 11 g)",
+        "q": 0.5,
+        "u": "sachet",
+        "l": "de levure chimique",
+        "ou": {
+          "q": 5.5,
+          "u": "g",
+          "l": "(sachets de 11 g)"
+        }
       },
       {
         "t": "10 g de bicarbonate de soude",
