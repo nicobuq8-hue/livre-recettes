@@ -794,8 +794,8 @@
         "g": "Les 3 ingrédients"
       },
       {
-        "t": "3 g d’épices à pain d’épices",
-        "q": 3,
+        "t": "4 g d’épices à pain d’épices",
+        "q": 4,
         "u": "g",
         "l": "d’épices à pain d’épices"
       },
@@ -806,7 +806,7 @@
         "l": "de vanille"
       },
       {
-        "t": "1 orange (zestes)",
+        "t": "1 oranges (zestes)",
         "q": 1,
         "l": "oranges (zestes)",
         "sg": "orange (zestes)"
@@ -839,7 +839,7 @@
         "l": "de farine"
       },
       {
-        "t": "½ sachet de levure chimique (5,5 g, sachets de 11 g)",
+        "t": "0,5 sachet de levure chimique",
         "q": 0.5,
         "u": "sachet",
         "l": "de levure chimique",
